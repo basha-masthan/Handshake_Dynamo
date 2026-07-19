@@ -1,0 +1,5 @@
+jobs/
+log-report.tar.gz
+__pycache__/
+*.pyc
+.gitignore
